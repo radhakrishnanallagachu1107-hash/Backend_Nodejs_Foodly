@@ -19,7 +19,7 @@ const PORT =process.env.PORT || 4000;
 
 dotEnv.config();
 //app.use(cors())
-app.use('/home', (req, res) => {
+app.use('/', (req, res) => {
     res.send("<h1>Welcome to the Page</h1>");
 });
 
